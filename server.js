@@ -137,10 +137,3 @@ Strict rules:
 });
 
 // Start the server
-app.listen(PORT, "127.0.0.1", () => {
-
-    console.log(
-        `CreatorFlow is running at http://127.0.0.1:${PORT}`
-    );
-
-});
